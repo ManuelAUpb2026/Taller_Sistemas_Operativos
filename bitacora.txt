@@ -1,0 +1,11 @@
+bash: confidencial.sh: Permiso denegado
+bash: ./confidencial.sh: Permiso denegado
+cat: confidencial.sh: Permiso denegado
+
+Tú (Dueño) lo leas y edites (Lectura = 4, Escritura = 2 → Total: 6).
+Tu grupo solo lea (Lectura = 4 → Total: 4).
+El resto no haga nada (Nada = 0 → Total: 0).
+
+¿Qué pasa? No dejará borrarlo.El sistema operativo no mira los permisos del archivo, sino los permisos de escritura de la carpeta que lo contiene
+
+

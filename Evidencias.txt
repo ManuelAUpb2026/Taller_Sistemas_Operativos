@@ -1,0 +1,563 @@
+    1  ls
+    2  cd Descargas/
+    3  ls
+    4  mkdir
+    5  mkdir --help
+    6  mkdir Evidencias_000530234
+    7  ls
+    8  cd Evidencias_000530234
+    9  mkdir 
+   10  cp etc/shells ~/Configs
+   11  cd ~shells
+   12  cd /
+   13  cd etc
+   14  cp shells ~/Taller1_000530234/configs/
+   15  cd
+   16  cd Taller1_000530234/configs/
+   17  cat Shells_1.txt
+   18  Touch  Shells_1.txt
+   19  touch Shells_1.txt
+   20  touch Shells_2.txt
+   21  nano Shells_2.txt 
+   22  cat shells > Shells_1.txt 
+   23  cat shells >> Shells_2.txt 
+   24  cat Shells_2.txt 
+   25  cat Shells_1.txt 
+   26  ls
+   27  cd imagenes
+   28  cd Imágenes/
+   29  mv Captura\ de\ pantalla\ de\ 2026-01-26\ 12-55-01.png evidencia_1
+   30  mv Captura\ de\ pantalla\ de\ 2026-01-26\ 13-20-07.png evidencia_2
+   31  mv Captura\ de\ pantalla\ de\ 2026-01-26\ 13-29-01.png evidencia_3
+   32  cp evidencia_1 ~/Taller1_000530234/Evidencias/
+   33  cp evidencia_2 ~/Taller1_000530234/Evidencias/
+   34  cp evidencia_3 ~/Taller1_000530234/Evidencias/
+   35  mv Captura\ de\ pantalla\ de\ 2026-01-26\ 13-34-50.png evidencia_de_cambio_de_nombre
+   36  cp evidencia_de_cambio_de_nombre ~/Taller1_000530234/Evidencias/
+   37  cd Taller1_000530234/
+   38  touch bitacora.txt
+   39  nano bitacora.txt 
+   40  cp bitacora.txt bitacora_backup_000530234
+   41  mv bitacora_backup_000530234.txt ~/Taller1_000530234/configs/Respaldo/
+   42  cat ~/Taller1_000530234/configs/Respaldo/bitacora_backup_000530234.txt 
+   43  rm bitacora.txt 
+   44  ls
+   45  cd Taller1_000530234/
+   46  ls
+   47  cd configs
+   48  ls
+   49  zip -r Taller1_000530234.zip Taller1_000530234/
+   50  btop
+   51  sudo apt install penguin
+   52  exit
+   53  iftop
+   54  sudo apt install iftop
+   55  iftop
+   56  clear
+   57  touch pedro
+   58  ls -l
+   59  mkdir helena
+   60  pwd
+   61  cp /home/aula211/pedro /home/aula211/helena/pedro.bk
+   62  ls -l
+   63  pwd
+   64  cd helena
+   65  cd ..
+   66  cd helena
+   67  cd pedro.bk
+   68  cd ..
+   69  tree
+   70  sudo apt install tree
+   71  tree
+   72  sudo apt install nano
+   73  cd helena
+   74  echo antonio >> pedro
+   75  echo pablo  >> pedro
+   76  ls -al
+   77  echo pablo  >> pedro.bk
+   78  history
+   79  factor
+   80  ps
+   81  kill factpr
+   82  kill factor
+   83  ps -a
+   84  htop
+   85  sudo 
+   86  su
+   87  su 
+   88  su
+   89  sudo apt install btop
+   90  Tree
+   91  cd ..
+   92  tree
+   93  sudo apt update
+   94  btop
+   95  pwd
+   96  ls
+   97  ls -l
+   98  ls -a
+   99  cd Escritorio/
+  100  pwd
+  101  mkdir SOG1
+  102  ls
+  103  cd SOG1/
+  104  CD ..
+  105  cd ..
+  106  pwd
+  107  cd ..
+  108  pwd
+  109  cd ..
+  110  pwd
+  111  cd ..
+  112  pwd
+  113  ls
+  114  cd home/aula211/Escritorio/SOG1/
+  115  ls
+  116  mkdir c1 c2 c3
+  117  ls
+  118  touch a1.txt
+  119  ls
+  120  tee a2.txt
+  121  ls
+  122  nano a3.txt
+  123  cat a1.txt
+  124  cat a2.txt
+  125  cat a3.txt
+  126  clear
+  127  cp a1.txt c1
+  128  ls
+  129  ls c1
+  130  cp *.txt c2
+  131  ls c2
+  132  mv a3.txt m3.txt
+  133  ls
+  134  mv m3.txt c3
+  135  ls
+  136  ls c3
+  137  cp -r c2 c3
+  138  ls c3
+  139  cd c1
+  140  pwd
+  141  ls ..
+  142  ls ../c2
+  143  cd ../c3/c2
+  144  ls ../../
+  145  cd ../../..
+  146  pwd
+  147  ls
+  148  zip -r SOG1.zip SOG1
+  149  ls
+  150  cd SOG1/
+  151  ls
+  152  rm a1.txt
+  153  ls
+  154  rm-i a2.txt
+  155  rm -i a2.txt
+  156  cd c2/
+  157  ls
+  158  rm *.txt
+  159  ls
+  160  cd ../..
+  161  pwd
+  162  rm -r SOG1
+  163  ls
+  164  unzip SOG1.zip 
+  165  ls
+  166  ls SOG1
+  167  clear
+  168  pwd
+  169  ls
+  170  ls-l
+  171  ls-s
+  172  ls- a
+  173  ls- l
+  174  s sl - l
+  175  s sl- a
+  176  ls -a
+  177  Escritorio/
+  178  pwd
+  179  mkdir SO G2
+  180  mdkir SO G2
+  181  ls
+  182  Escritorio/ mkdir SO G2
+  183  Escritorio/ls
+  184  Escritorio/ ls
+  185  Escritorio/ cd
+  186  /home
+  187  home
+  188  /pwd
+  189  pwd
+  190  mkdir SO G2 c1 c2 c3
+  191  Escritorio/mkdir
+  192  Escritorio/$ mkdir SO G2
+  193  mkdir
+  194  --help
+  195  mkdir c1
+  196  cd /Escritorio
+  197  cd Escritorio/
+  198  cp c1
+  199  cd GO S2
+  200  cd SO GO2/
+  201  cd SO G2/
+  202  cd SO G2 
+  203  cd SO G2/
+  204  cd SOG2/
+  205  ls c1
+  206  touch a1.txt
+  207  touch a1. txt
+  208  ls
+  209  tee a2..txt
+  210  cd Escritorio/
+  211  touch a1.txt
+  212  ls
+  213  cat a3.txt
+  214  cp a
+  215  cp a1 txt.c1
+  216  ls c1
+  217  cd .. pwd
+  218  cd.. pwd
+  219  cd..pwd
+  220  cd Escritorio/
+  221  cd.. pwd
+  222  zip -r SOG2.zip SOG2
+  223  ls
+  224  cd GO S2
+  225  CD SOG2
+  226  cd SOG2
+  227  rm a2.txt
+  228  pwd
+  229  sl
+  230  ls../c2
+  231  ls.. /c2
+  232  cd c1/
+  233  ls..
+  234  ls../c2
+  235  ls ../c2
+  236  pwd
+  237  cd .. /c3/c2
+  238  cd ../c3/c2
+  239  pwd
+  240  cd ../c3/c2
+  241  ls ../../c1
+  242  rm -r SOG2
+  243  cd Escritorio
+  244  clear
+  245  cd Escritorio/
+  246  ls .. /c3/c2
+  247  rm -r SOG2
+  248  schh
+  249  sch
+  250  aah
+  251  ssh
+  252  cd
+  253  ls -l
+  254  cd Descargas
+  255  [200~chmod 400 "miPrimerLlave.pem"~
+  256  chmod 400 "miPrimerLlave.pem"
+  257  ssh -i "miPrimerLlave.pem" ubuntu@ec2-98-92-106-240.compute-1.amazonaws.com
+  258  exit
+  259  apt install gift
+  260  root
+  261  apt install gift
+  262  sudo passwd root
+  263  ls -a
+  264  "apt install gift"
+  265  apt install gift
+  266  sudo
+  267  switch user
+  268  sudo apt install gift
+  269  [200~# apt-get install git~
+  270  # apt-get install git
+  271  ls -a
+  272  sudo apt update
+  273  sudo apt install git -y
+  274  git config --global user.name Ofi
+  275  git config --global user.email keaseh43@gmail.com
+  276  git congif --list
+  277  git config --global user.name "Ofi"
+  278  git config --list
+  279  mkdir taller 3
+  280  cd taller 3/
+  281  -/taller 3$ git init
+  282  mkdir taller3
+  283  git init
+  284  echo "Primer repositorio en Github"> README.md
+  285  ls
+  286  ls -a
+  287  cat README.md
+  288  git add .
+  289  git commit -m "Agregue el README.md" [master (commit - raíz) 5ebb884] Agregue el README.md
+  290  git commit -m "Agregue el README.md" [master (commit - raíz) 5ebb884] Agregue el README.md 1file changed, 1 insertion (+) create mode 100644 README.md
+  291  git commit -m "Agregue el README.md" [master (commit - raíz) 5ebb884] Agregue el README.md 1 file changed, 1 insertion (+) create mode 100644 README.md
+  292  git add -
+  293  git add .
+  294  git remote add origin [200~https://github.com/Ofi6/repositorioSISTEMAS-OPERATIVOS.git~
+  295  git push -u origin master
+  296  git remote add origin https://github.com/Ofi6/repositorioSISTEMAS-OPERATIVOS.git
+  297  git push -u origin master
+  298  git remote add origin ~https://github.com/Ofi6/repositorioSISTEMAS-OPERATIVOS.git
+  299  https://github.com/Ofi6/repositorioSISTEMAS-OPERATIVOS.git
+  300  git remote add origin https://github.com/Ofi6/repositorioSISTEMAS-OPERATIVOS.git
+  301  remoto origin
+  302  add new origin
+  303  git remote add new origin
+  304  https://github.com/Ofi6/repositorioSISTEMAS-OPERATIVOS.git
+  305  git remote add new origin https://github.com/Ofi6/repositorioSISTEMAS-OPERATIVOS.git
+  306  git remote add https://github.com/Ofi6/repositorioSISTEMAS-OPERATIVOS.git
+  307  git push -u origin master
+  308  git push -u origin master '?[200~https://github.com/Ofi6/repositorioSISTEMAS-OPERATIVOS.git~'
+  309  git remote add origin '?[200~https://github.com/Ofi6/repositorioSISTEMAS-OPERATIVOS.git~'
+  310  git push -u origin master '?[200~https://github.com/Ofi6/repositorioSISTEMAS-OPERATIVOS.git~'
+  311  git remote add origin https://github.com/Ofi6/repositorioSISTEMAS-OPERATIVOS.git
+  312  cd taller3/
+  313  git remote add origin https://github.com/Ofi6/repositorioSISTEMAS-OPERATIVOS.git
+  314  git push -u origin master
+  315  mkdir taller3.1
+  316  cd taller3.1
+  317  git init
+  318  echo "primer repositorio en Github"> README.md
+  319  ls README.md
+  320  ls -a
+  321  cat README.md
+  322  git add .
+  323  git commit -m "Añadi el README.md" [master (commit - Raíz) 5ebb884] Añadi el README.md 1 file changed, 1 insertion (+) create mode 100644 README.md
+  324  git commit -m "Añadi el README.md" [master (commit -raíz) 5ebb884] Añadi el README.md 1 file changed, 1 insertion (+) create mode 100644 README.md
+  325  git commit -m Añadi el README.md [Master (commit - raíz) 5ebb884] Añadi el README.md 1 file changed, 1 insertion (+) create mode 100644 README.md
+  326  git remote add origin https://github.com/Ofi6/repositorioSISTEMAS-OPERATIVOS.git
+  327  git push -u origin master
+  330  mkdir taller3_000610959
+  331  cd taller3_000610959
+  332  git init
+  333  echo "primer repositorio en Github"> README.md
+  334  ls
+  335  ls -a
+  336  cat README.md
+  337  git add .
+  338  git commit -m "Añadi el README.md"
+  339  git remote add origin https://github.com/Ofi6/repositorioSISTEMAS-OPERATIVOS.git
+  340  git push -u origin master
+  341  push -u origin master
+  342  git push -u origin master
+  343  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
+  344  git push -u origin master
+  345  https://github.com/dylanaraps/neofetch.git
+  346  sudo apt update
+  347  sudo apt install neofetch
+  348  git push -u origin master
+  349  clear
+  350  git push -u origin master
+  351  cd taller3_000610959
+  352  git push -u origin master
+  353  mkdir taller3upb
+  354  cd taller3upb
+  355  git init
+  356  echo "Primer Repositorio en Github"> README.md
+  357  ls
+  358  ls-a
+  359  ls -a
+  360  cat README.md
+  361  git add .
+  362  git commit -m "Añadi el README.md"
+  363  git remote add origin https://github.com/Ofi6/repositorioSISTEMAS-OPERATIVOS.git
+  364  git push -u origin master
+  365  cd taller3upb
+  366  git push -u origin master
+  367  cd taller3upb
+  368  git
+  369  git push -u origin master
+  370  cd taller3
+  371  git push -u origin master
+  372  cd taller3_000610959
+  373  git push -u origin master
+  374  cd taller 3_000610959
+  375  cd taller3_000610959
+  376  git push -u origin master
+  377  cd taller3
+  378  git push u-origin master
+  379  git remote add origin
+  380  git remote add origin https://github.com/Ofi6/repositorioSISTEMAS-OPERATIVOS.git
+  381  git push -u origin master
+  382  cd taller3.1
+  383  git push -u origin master
+  384  mkdir taller3.2
+  385  cd taller 3.2/
+  386  cd taller3.2/
+  387  echo "primer Repertorio en Github> README.md
+  388  cd taller3.2/
+  389  echo "Primer Repositorio en Github > README.md
+  390  echo "Primer Repositorio en Github" > README.md
+  391  mkdir taller_3
+  392  cd taller_3/
+  393  git init
+  394  echo "Primer Repositorio en Github" > README.md
+  395  ls
+  396  ls -a
+  397  cat README.md
+  398  git add .
+  399  git commit -m "Añadi el README.md"
+  400  git remote add origin https://github.com/Ofi6/repositorioSISTEMAS-OPERATIVOS.git
+  401  git push u -origin master
+  402  git push -u origin master
+  403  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
+  404  git push -u origin master
+  407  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
+  408  git push -u origin master
+  409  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
+  410  git push -u origin master
+  411  neofetch  412  pwd
+  413  cd e
+  414  cd ~/Escritorio/
+  415  ls
+  416  mkdir SOG0
+  417  mkgir SOG1
+  418  mkfir SOG1
+  419  mkdir SOG1
+  420  touch a1.txt a2.txt f1.jpg f2.jpg v1.mp3 v2.mp3
+  421  mv + SOG1
+  422  mv *.txt
+  423  ls
+  424  mv.txt SOG1
+  425  cd SOG1
+  426  LS
+  427  ls
+  428  mv *SOG1
+  429  mv * SOG1
+  430  cd ..
+  431  mv * SOG1
+  432  mv * .txt 
+  433  ls
+  434  cd SOG1
+  435  mkadir
+  436  mkdir sog2
+  437  mv *.txt SOG2
+  438  ls> salida.txt
+  439  cat salida.txt
+  440  pwd >salida
+  441  cat salida.txt
+  442  pwd > salida
+  443  cat salida.txt
+  444  cd SOG2
+  445  cd 
+  446  cd ~/Escritorio/
+  447  mkdir SOG1
+  448  touch a1.txt f1 .jpg v1.mp3
+  449  ls
+  450  mv*.txt SOG1
+  451  mv*.txt
+  452  mv *SOG1
+  453  cd SOG1
+  454  ls
+  455  file cancion.mp3
+  456  file Cancion.mp3 
+  457  ls
+  458  nano a1.txt
+  459  grep "Hola" a1.txt
+  460  nano a3.txt
+  461  nano a2.txt
+  462  grep -r "UPB"
+  463  ls 1 grep jpg
+  464  ls 1 grep.jpg
+  465  ls 1 grep jpg
+  466  history
+  467  history 1 grep "cp"
+  468  history 1 
+  469  history | grep "cp"
+  470  ps -a
+  471  ps -A
+  472  ps -A | grep firefox
+  473  pwd
+  474  cd Escritorio/
+  475  ls
+  476  mkdir SOG2
+  477  ls
+  478  cd SOG2
+  479  cd /
+  480  cd ~ 
+  481  pwd
+  482  cd / 
+  483  cd ~/Escritorio/SOG2
+  484  man cp
+  485  man ls
+  486  pwd
+  487  touch a1.txt a2.txt a3.txt c1.mp3 c2.mp3 c3.mp3 i1.jpg i2.jpg i3 jpg
+  488  ls
+  489  mkdir  m1 m2 m3 
+  490  ls
+  491  ls > salida.txt
+  492  ls > salida1.txt
+  493  cat salida1.txt
+  494  pwd > salida1.txt
+  495  cat > salida1.txt
+  496  ip a
+  497  sudo apt update
+  498  sudo install openssh-0
+  499  sudo install openssh-server
+  500  sudo apt install openssh-server
+  501  sudo systemctl status
+  502  sudo systemctl enable
+  503  sudo systemctl enable
+  504  sudo systemctl open
+  505  sudo systemctl open-server
+  506  sudo systemctl enable ssh
+  507  sudo systemctl status
+  508  sudo systemctl status ssh
+  509  ssh aula211@10.37.60.146
+  510  cd 
+  511  cd ~
+  512  mkdir Taller4_000530234
+  513  touch Evidencias.txt
+  514  sh
+  515  pwd
+  516  cd Taller4_000530234/
+  517  touch Evidencias.txt
+  518  touch confidencial.sh bitacora.txt
+  519  Bash
+  520  cat confidencial.sh 
+  521  chmod 000 confidencial.sh 
+  522  cat confidencial.sh 
+  523  nano confidencial.sh 
+  524  ./ confidencial.sh 
+  525  ./confidencial.sh 
+  526  echo 'echo "Acceso concedido"' > confidencial.sh
+  527  chmod 111 confidencial.sh 
+  528  echo 'echo "Acceso concedido"' > confidencial.sh
+  529  chmod 755 confidencial.sh 
+  530  echo 'echo "Acceso concedido"' > confidencial.sh
+  531  nano bitacora.txt 
+  532  chmod 000 confidencial.sh 
+  533  nano confidencial.sh 
+  534  nano bitacora.txt 
+  535  cd
+  536  mkdir cajaFuerte
+  537  cd cajaFuerte/
+  538  cd
+  539  chmod 777 cajaFuerte/
+  540  cd cajaFuerte/
+  541  touch oro.txt
+  542  cd
+  543  chdmod 400 cajaFuerte/oro.txt 
+  544  chmod 400 cajaFuerte/oro.txt 
+  545  chmod a-w cajaFuerte/
+  546  rm cajaFuerte/oro.txt 
+  547  cd Taller4_000530234/
+  548  nano bitacora.txt 
+  549  #!/bin/bash
+  550  nano perfil_sistema.sh
+  551  chmod +x perfil_sistema.sh
+  552  ./perfil_sistema.sh
+  553  touch datos1.txt datos2.txt notas.txt
+  554  nano organizador.sh
+  555  chmod +x organizador.sh
+  556  ./organizador.sh
+  557  touch organizador.sh
+  558  nano organizador.sh
+  559  chmod +x organizador.sh
+  560  ./organizador.sh
+  561  ./organizador.sh 
+  562  ls
+  563  ./organizador.sh 
+  564  nano organizador.sh 
+  565  bash organizador.sh
+  566  nano organizador.sh 
+  567  bash organizador.sh
+  568  history > Evidencias.txt
